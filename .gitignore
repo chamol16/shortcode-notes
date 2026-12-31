@@ -1,0 +1,16 @@
+# The compiled app and the zip ARE tracked on purpose (the work computer blocks downloads/compilers).
+
+# Windows / editor noise
+Thumbs.db
+Desktop.ini
+.vs/
+.vscode/
+.claude/
+
+# Personal notes and temporary files, never publish these
+notes.json
+notes.json.*
+*.tmp
+*.bak
+*.damaged-*
+my-notes-backup*.json
